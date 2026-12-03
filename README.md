@@ -1,6 +1,6 @@
-# Angular / TypeScript Developer
+# Angular & TypeScript Developer
 
-Based in Budapest. What I enjoy most is taking an idea all the way to something that runs in production.
+I build web applications, from the first idea to production.
 
 ## What I've been building
 
